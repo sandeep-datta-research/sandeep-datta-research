@@ -2,7 +2,7 @@
 
 <!-- Animated Typing Header -->
 <a href="https://github.com/sandeep-datta-research">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Sandeep+Datta+%F0%9F%91%8B;17+y%2Fo+Builder+%E2%80%A2+AI%2C+Systems+%26+Cybersecurity;Creator+of+Stellar+Music+%26+Luna+AI" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Silkscreen&weight=700&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Hey%2C+I'm+Sandeep+Datta;17+y%2Fo+Builder+%E2%80%A2+AI%2C+Systems+%26+Cybersecurity;Creator+of+Stellar+Music+%26+Luna+AI" alt="Typing SVG" />
 </a>
 
 <p align="center">
