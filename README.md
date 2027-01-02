@@ -11,8 +11,8 @@
 </p>
 
 <p align="center">
-  <a href="https://get-stellar-music.vercel.app"><img src="https://img.shields.io/badge/Stellar_Music-Live_Site-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Stellar Music" /></a>
-  <a href="https://stellar-music-pi.vercel.app"><img src="https://img.shields.io/badge/Stellar-Web_App-111111?style=for-the-badge&logo=musicbrainz&logoColor=A78BFA" alt="Stellar Web App" /></a>
+  <a href="https://get-stellar-music.pages.dev"><img src="https://img.shields.io/badge/Stellar_Music-Live_Site-7C3AED?style=for-the-badge&logo=cloudflarepages&logoColor=white" alt="Stellar Music" /></a>
+  <a href="https://stellar-music.pages.dev"><img src="https://img.shields.io/badge/Stellar-Web_App-111111?style=for-the-badge&logo=musicbrainz&logoColor=A78BFA" alt="Stellar Web App" /></a>
   <a href="https://github.com/sandeep-datta-research?tab=repositories"><img src="https://img.shields.io/badge/Repositories-17%2B-1F2937?style=for-the-badge&logo=github&logoColor=white" alt="Repos" /></a>
   <img src="https://komarev.com/ghpvc/?username=sandeep-datta-research&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -37,8 +37,8 @@
 <p align="center">
   <a href="https://github.com/sandeep-datta-research/stellar"><strong>Source Code (stellar)</strong></a> ·
   <a href="https://github.com/sandeep-datta-research/stellar-web"><strong>Releases & Website (stellar-web)</strong></a> ·
-  <a href="https://stellar-music-pi.vercel.app"><strong>Launch Web App</strong></a> ·
-  <a href="https://stellar-music-pi.vercel.app/?tv=1"><strong>Web TV Mode</strong></a>
+  <a href="https://stellar-music.pages.dev"><strong>Launch Web App</strong></a> ·
+  <a href="https://stellar-music.pages.dev/?tv=1"><strong>Web TV Mode</strong></a>
 </p>
 
 ---
@@ -47,7 +47,7 @@
 
 | Project | What It Is | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Stellar Music** | Cross-platform OLED music player with ambient lighting, Audio Lab 10-band DSP & 8D spatial audio | `TypeScript` `Kotlin` `Web Audio` `GPL-3.0` | [Code](https://github.com/sandeep-datta-research/stellar) · [Live](https://get-stellar-music.vercel.app) |
+| **Stellar Music** | Cross-platform OLED music player with ambient lighting, Audio Lab 10-band DSP & 8D spatial audio | `TypeScript` `Kotlin` `Web Audio` `GPL-3.0` | [Code](https://github.com/sandeep-datta-research/stellar) · [Live](https://get-stellar-music.pages.dev) |
 | **Luna AI** | Full-stack multi-LLM chat platform (OpenRouter, Groq, Gemini, NVIDIA, Hugging Face) with streaming & memory | `React 19` `Express` `MongoDB` `Supabase` | [Code](https://github.com/sandeep-datta-research/Luna) |
 | **Deimos AI** | Parent AI hub & innovation studio behind Luna AI with GPU-conscious 3D scenes | `Next.js 16` `TypeScript` `Three.js` `GSAP` | [Code](https://github.com/sandeep-datta-research/Deimosai) |
 | **Sandeep — The Series** | Cinematic streaming-inspired personal developer portfolio | `React` `TypeScript` `Vite` | [Code](https://github.com/sandeep-datta-research/Serius) |
